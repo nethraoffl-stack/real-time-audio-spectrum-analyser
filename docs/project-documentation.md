@@ -102,3 +102,49 @@ The visualisation uses three techniques to improve its appearance:
 - **Peak Hold:** Temporarily displays peak indicators before they gradually decrease.
 
 *Note: The displayed bars represent relative frequency magnitudes, not calibrated sound pressure levels.*
+---
+
+# Testing and Challenges
+
+## Testing
+
+The project was tested in stages:
+
+| Test | Observation |
+|---|---|
+| OLED initialisation | Display successfully initialised. |
+| Microphone initialisation | ESP32 successfully received audio through I2S. |
+| Initial frequency visualisation | Bass, Mid, and Treble bars were displayed. |
+| 18-band implementation | Expanded the visualisation to 18 frequency bands. |
+| Audio playback | Bars responded dynamically while music was played. |
+
+## Challenges Faced
+
+### 1. OLED Display Setup
+
+Getting the OLED display working involved identifying the correct display driver and setting up the connections.
+
+### 2. I2S Communication
+
+Understanding how the ESP32 communicates with the INMP441 microphone was an important part of the project.
+
+### 3. FFT Implementation
+
+Processing the audio samples and dividing the frequency spectrum into 18 bands required experimenting with the FFT implementation.
+
+### 4. Bass Response
+
+During quiet-room testing, the bass-frequency bars sometimes showed unusually high readings. This remains an area for further investigation.
+
+## Current Limitations
+
+- Frequency magnitudes are relative, not calibrated sound levels.
+- Background noise can influence the visualisation.
+- The bass response needs further testing and refinement.
+
+## Future Improvements
+
+- Investigate the unusually high bass readings.
+- Test the system using different frequencies and audio sources.
+- Refine frequency-band scaling.
+- Experiment with additional display effects.
