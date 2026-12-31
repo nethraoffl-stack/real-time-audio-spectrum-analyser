@@ -64,3 +64,27 @@ See [Hardware Connections](docs/project-documentation.md) for the wiring details
 
 - Understanding I2S communication between the ESP32 and microphone.
 - Getting the OLED display working with the SH1106 driver.
+- Implementing FFT-based frequency analysis.
+- Adjusting the frequency bands and display response.
+- Bass readings appeared unusually high during quiet-room testing and need further investigation.
+
+The displayed values represent relative frequency magnitudes, not calibrated sound levels.
+
+## 🚀 Future Improvements
+
+- Investigate and refine bass-frequency response.
+- Test the analyser with different audio frequencies.
+- Improve frequency-band scaling.
+- Add more visualisation features.
+
+## 📚 What I Learned
+
+- ESP32 programming using Arduino IDE.
+- Interfacing a digital microphone using I2S.
+- Working with OLED displays.
+- Understanding and implementing FFT.
+- Processing audio samples and visualising frequency data.
+
+## 📌 Project Status
+
+The 18-band audio spectrum visualisation is working. Further testing and improvements are ongoing.
