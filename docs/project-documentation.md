@@ -157,7 +157,7 @@ Further testing and improvements, particularly to the bass-frequency response, a
 
 **Project:** Real-Time Audio Spectrum Analyser
 
-**Developed by:** Nia
+**Developed by:** Nethra Karthikeyan
 
 **Year:** 2026
 ## Future Improvements
