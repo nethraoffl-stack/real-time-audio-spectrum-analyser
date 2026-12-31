@@ -75,3 +75,30 @@ The calculated magnitudes are converted into bar heights and displayed on the SH
 Smoothing is applied to make the bars move more naturally, while peak indicators briefly hold higher values before falling.
 
 The result is a real-time, 18-band audio spectrum visualisation.
+---
+
+# Technical Specifications
+
+| Parameter | Value |
+|---|---|
+| Microcontroller | ESP32 |
+| Microphone | INMP441 |
+| Display | 1.3-inch SH1106 OLED |
+| Audio Interface | I2S |
+| Display Interface | I2C |
+| Sampling Frequency | 16,000 Hz |
+| Number of Samples | 1,024 |
+| FFT Algorithm | Fast Fourier Transform |
+| Frequency Bands | 18 |
+| Noise Gate | 18,000 |
+| OLED Resolution | 128 × 64 pixels |
+
+## Display Processing
+
+The visualisation uses three techniques to improve its appearance:
+
+- **Normalisation:** Scales the frequency magnitudes relative to the strongest band.
+- **Smoothing:** Reduces sudden changes in bar height.
+- **Peak Hold:** Temporarily displays peak indicators before they gradually decrease.
+
+*Note: The displayed bars represent relative frequency magnitudes, not calibrated sound pressure levels.*
