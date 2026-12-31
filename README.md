@@ -88,3 +88,6 @@ The displayed values represent relative frequency magnitudes, not calibrated sou
 ## 📌 Project Status
 
 The 18-band audio spectrum visualisation is working. Further testing and improvements are ongoing.
+## 📸 Project Gallery
+
+![Real-Time Audio Spectrum Analyser](images/Audio-Analyser.jpeg)
