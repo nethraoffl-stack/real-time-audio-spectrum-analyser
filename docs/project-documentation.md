@@ -141,7 +141,25 @@ During quiet-room testing, the bass-frequency bars sometimes showed unusually hi
 - Frequency magnitudes are relative, not calibrated sound levels.
 - Background noise can influence the visualisation.
 - The bass response needs further testing and refinement.
+---
 
+# Project Status
+
+<badge color="success">Working prototype</badge>
+
+The 18-band Real-Time Audio Spectrum Analyser has been implemented and tested.
+
+The ESP32 captures audio through the INMP441 microphone, processes the samples using FFT, and displays the resulting frequency activity on the SH1106 OLED.
+
+Further testing and improvements, particularly to the bass-frequency response, are planned.
+
+---
+
+**Project:** Real-Time Audio Spectrum Analyser
+
+**Developed by:** Nia
+
+**Year:** 2026
 ## Future Improvements
 
 - Investigate the unusually high bass readings.
