@@ -30,3 +30,48 @@ The OLED display communicates with the ESP32 through the I2C interface.
 
 - **I2S:** Used to receive digital audio data from the INMP441 microphone.
 - **I2C:** Used to communicate with the SH1106 OLED display.
+---
+
+# Working Principle
+
+The Real-Time Audio Spectrum Analyser works by capturing sound, converting it into digital samples, analysing its frequency components, and displaying the results on an OLED screen.
+
+## 1. Audio Input
+
+The INMP441 microphone captures surrounding sound and converts it into digital audio data.
+
+The ESP32 receives this data through its I2S interface.
+
+## 2. Audio Sampling
+
+The ESP32 collects 1,024 audio samples at a sampling frequency of 16,000 Hz.
+
+These samples form the input for frequency analysis.
+
+## 3. Signal Processing
+
+Before analysis, the average value of the samples is calculated and removed to eliminate the DC offset.
+
+A Hamming window is then applied to reduce spectral leakage, which can otherwise affect the frequency analysis.
+
+## 4. Fast Fourier Transform (FFT)
+
+The FFT converts the audio signal from the time domain into the frequency domain.
+
+This allows the system to identify the different frequency components present in the captured sound.
+
+## 5. Frequency Band Division
+
+The frequency spectrum is divided into 18 bands.
+
+The magnitude of each band is calculated and normalised relative to the strongest band.
+
+A noise gate is also used to suppress low-level background readings.
+
+## 6. OLED Visualisation
+
+The calculated magnitudes are converted into bar heights and displayed on the SH1106 OLED.
+
+Smoothing is applied to make the bars move more naturally, while peak indicators briefly hold higher values before falling.
+
+The result is a real-time, 18-band audio spectrum visualisation.
